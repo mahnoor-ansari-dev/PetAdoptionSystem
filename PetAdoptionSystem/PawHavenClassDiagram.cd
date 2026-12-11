@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="PetAdoptionSystem.Pet">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <AssociationLine Name="AdoptionApplication" Type="PetAdoptionSystem.AdoptionApplication">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.647" Y="0.06" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAEIgAAAAAAAACAAEAAIAAAAAAAACAAAAAAAAIAAQA=</HashCode>
+      <FileName>Pet.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="AdoptionApplication" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="PetAdoptionSystem.Applicant">
+    <Position X="2.5" Y="0.5" Width="1.5" />
+    <AssociationLine Name="AdoptionApplication" Type="PetAdoptionSystem.AdoptionApplication">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.244" Y="0.06" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAABAAACAAAAAAAAAAoAAAAAAAAAQCAAAAAAAAAAA=</HashCode>
+      <FileName>Applicant.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="AdoptionApplication" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="PetAdoptionSystem.AdoptionApplication">
+    <Position X="5.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAAAABCAAAAAAAAAIAAAAAAAAAAAAkAAAAAAA=</HashCode>
+      <FileName>AdoptionApplication.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.Authentication">
+    <Position X="7.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Authentication.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.PetManager">
+    <Position X="9.5" Y="1.25" Width="1.5" />
+    <AssociationLine Name="Pet" Type="PetAdoptionSystem.Pet" ManuallyRouted="true">
+      <Path>
+        <Point X="9.5" Y="2.394" />
+        <Point X="8.84" Y="2.394" />
+        <Point X="8.84" Y="3.448" />
+        <Point X="1.25" Y="3.448" />
+        <Point X="1.25" Y="2.95" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAKYAAAAAAAAAAAAAABCAAAAAAAAAAAAA=</HashCode>
+      <FileName>PetManager.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Pet" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="PetAdoptionSystem.ApplicationManager">
+    <Position X="11.75" Y="1" Width="1.5" />
+    <AssociationLine Name="AdoptionApplication" Type="PetAdoptionSystem.AdoptionApplication">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.013" Y="0.022" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAAAAAAAAAAAAAIAAAAAQAAAAECIAAAAAAAAA=</HashCode>
+      <FileName>ApplicationManager.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="AdoptionApplication" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="PetAdoptionSystem.WelcomeLoginForm">
+    <Position X="0.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAIAAACAAAAAAAACIAEgCAEAAAABAEpAAAQAEAAI=</HashCode>
+      <FileName>WelcomeLoginForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.DashboardForm">
+    <Position X="2.25" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BgABAYAAICAAIgAAgACEAEgSAEEAIQQAAKBAAAiAAgA=</HashCode>
+      <FileName>DashboardForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.ManagePetsForm">
+    <Position X="4" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACIEQAgQCkgIACAACCAgAACAACEAEAAoIAIAAhAAAA=</HashCode>
+      <FileName>ManagePetsForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.BrowsePetsForm">
+    <Position X="5.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAJAUAgBCAAIIEAACDIAABCAACQAEAIoIAAEAhAgAA=</HashCode>
+      <FileName>BrowsePetsForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.ManageApplicationsForm">
+    <Position X="7.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAQAgQCACIAAAACCEACgCAAGQIUQCoIAAAAhAAAA=</HashCode>
+      <FileName>ManageApplicationsForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.ViewPetDetailsForm">
+    <Position X="9.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAoCAAAAACBAAAAAAAXAiAQKAAAAQABQACgAgAISAEA=</HashCode>
+      <FileName>ViewPetDetailsForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.AddEditPetForm">
+    <Position X="11" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAgQACIAoAAACBCAACgCSQWBIAhAAAAEgAAgAAg=</HashCode>
+      <FileName>AddEditPetForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PetAdoptionSystem.AdoptionApplicationForm">
+    <Position X="12.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAEEAECIiAAABCAKAICwCAACBAIBgAAQkoAAAAAA=</HashCode>
+      <FileName>AdoptionApplicationForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

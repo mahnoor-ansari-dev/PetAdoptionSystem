@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PetAdoptionSystem.Tests/PetAdoptionSystem.Tests.csproj" Id="14798298-c2a3-4726-a240-c99b6efe625d" />
+  <Project Path="PetAdoptionSystem/PetAdoptionSystem.csproj" />
+</Solution>
