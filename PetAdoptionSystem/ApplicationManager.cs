@@ -271,7 +271,7 @@ namespace PetAdoptionSystem
                             command.Parameters.AddWithValue("@ApplicationID", applicationID);
 
                             object result = command.ExecuteScalar();
-
+                            
                             if (result == null)
                             {
                                 transaction.Rollback();
