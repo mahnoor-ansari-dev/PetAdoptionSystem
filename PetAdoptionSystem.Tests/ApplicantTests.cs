@@ -1,32 +1,36 @@
-﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+﻿// Imports MSTest, which provides the tools needed to write and run unit tests.
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+
+// Imports the main project so we can access the Applicant class.
 using PetAdoptionSystem;
 
-namespace PetAdoptionSystem.Tests
-{
-    [TestClass]
+namespace PetAdoptionSystem.Tests 
+
+    [TestClass] // Marks this class as a test class.
     public class ApplicantTests
     {
-        [TestMethod]
+        [TestMethod] // Tests whether valid applicant details pass validation.
         public void ValidateApplicantDetails_ReturnsTrue_WhenDetailsAreValid()
         {
-            // Arrange
-            Applicant applicant = new Applicant
+            // ARRANGE: Create an Applicant object and provide valid test details.
+            Applicant applicant = new Applicant //Creates an Applicant object and assigns values to its properties immediately.
             {
                 ApplicantName = "John",
                 ContactNumber = "0501234567",
                 Email = "john@gmail.com",
                 Address = "Fujairah"
             };
-            // Act
+            // ACT: Call the validation method and store its result.
             bool result = applicant.ValidateApplicantDetails();
-            // Assert
+            
+            // ASSERT: Check that the validation result is true.
             Assert.IsTrue(result);
         }
 
-        [TestMethod]
+        [TestMethod] // Tests whether validation fails when the email format is invalid.
         public void ValidateApplicantDetails_ReturnsFalse_WhenEmailIsInvalid()
         {
-            // Arrange
+            // ARRANGE: Create an Applicant object with an invalid email address.
             Applicant applicant = new Applicant
             {
                 ApplicantName = "John",
@@ -35,19 +39,19 @@ namespace PetAdoptionSystem.Tests
                 Address = "Fujairah"
             };
 
-            // Act
+            // ACT: Call the validation method.
             bool result = applicant.ValidateApplicantDetails();
 
-            // Assert
+            // ASSERT: Check that the validation result is false.
             Assert.IsFalse(result);
         }
 
 
 
-        [TestMethod]
+        [TestMethod] // Tests whether validation fails when the email address is incomplete.
         public void ValidateApplicantDetails_ReturnsFalse_WhenEmailIsIncomplete()
         {
-            // Arrange
+            // ARRANGE: Create an Applicant object with an incomplete email address.
             Applicant applicant = new Applicant
             {
                 ApplicantName = "John",
@@ -56,10 +60,10 @@ namespace PetAdoptionSystem.Tests
                 Address = "Fujairah"
             };
 
-            // Act
+            // ACT: Call the validation method.
             bool result = applicant.ValidateApplicantDetails();
 
-            // Assert
+            // ASSERT: Check that the validation result is false.
             Assert.IsFalse(result);
         }
 

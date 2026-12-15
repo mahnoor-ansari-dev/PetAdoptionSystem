@@ -1,38 +1,42 @@
-﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+﻿// Imports MSTest, which provides tools for writing and running unit tests.
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+// Imports the main project so we can access the Authentication class.
 using PetAdoptionSystem;
 
+// Defines the namespace for the test project.
 namespace PetAdoptionSystem.Tests
 {
-    [TestClass]
+    [TestClass] // Marks this class as a test class.
     public sealed class AuthenticationTests
     {
+        // Creates an Authentication object that can be used by both test methods.
         private Authentication authentication = new Authentication();
 
-        [TestMethod]
+        [TestMethod] // Tests whether the login system accepts correct credentials.
         public void ValidateCredentials_ReturnsTrue_WhenCredentialsAreCorrect()
         {
-            // Arrange
+            // ARRANGE: Prepare the correct username and password.
             string username = "user123";
             string password = "12345";
 
-            // Act
+            // ACT: Pass the credentials to the validation method.
             bool result = authentication.ValidateCredentials(username, password);
 
-            // Assert
+            // ASSERT: Check that the method returns true.
             Assert.IsTrue(result);
         }
 
-        [TestMethod]
+        [TestMethod] // Tests whether the login system rejects an incorrect password.
         public void ValidateCredentials_ReturnsFalse_WhenPasswordIsIncorrect()
         {
-            // Arrange
+            // ARRANGE: Prepare the correct username but an incorrect password.
             string username = "user123";
             string password = "wrongpassword";
 
-            // Act
+            // ACT: Pass the credentials to the validation method.
             bool result = authentication.ValidateCredentials(username, password);
 
-            // Assert
+            /// ASSERT: Check that the method returns false.
             Assert.IsFalse(result);
         }
     }

@@ -2,6 +2,9 @@ namespace PetAdoptionSystem
 {
     public partial class DashboardForm : Form
     {
+
+        private const int RecentApplicationLimit = 5;
+
         public DashboardForm() //Constructor
         {
             InitializeComponent();
@@ -66,7 +69,7 @@ namespace PetAdoptionSystem
         private void LoadRecentApplications()
         {
             List<AdoptionApplication> applications =
-                AppData.ApplicationManager.GetRecentApplications(5);
+                AppData.ApplicationManager.GetRecentApplications(RecentApplicationLimit);
 
             dgvRecentApplications.Rows.Clear();
 
