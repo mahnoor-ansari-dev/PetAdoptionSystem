@@ -4,7 +4,8 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 // Imports the main project so we can access the Applicant class.
 using PetAdoptionSystem;
 
-namespace PetAdoptionSystem.Tests 
+namespace PetAdoptionSystem.Tests
+{ 
 
     [TestClass] // Marks this class as a test class.
     public class ApplicantTests
